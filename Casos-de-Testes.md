@@ -1,5 +1,5 @@
 
-# 📋 Plano e Estratégia de Testes - My Closet Angel
+# 📋 Casos de Testes - My Closet Angel
 
 Baseado na **ISO-29119-3**.  
 
