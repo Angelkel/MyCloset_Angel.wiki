@@ -38,7 +38,8 @@ Aqui você encontra os principais documentos do projeto:
 - ✅ [Critérios de Aceite](Criterios-de-Aceite)  
 - 🎯 [Plano de Testes](Plano-de-Teste)
 - 📋 [Casos de Testes](Casos-de-Testes)  
-- 🪲 [Registro Incidentes](Registros-Incidentes)  
+- 🪲 [Registro de Incidentes](https://github.com/Angelkel/MyCloset_Angel/issues)
+  
 
 
 
