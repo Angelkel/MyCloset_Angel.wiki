@@ -36,7 +36,7 @@ Aqui você encontra os principais documentos do projeto:
 - 🛠️ [Requisitos Não Funcionais](Requisitos-Nao-Funcionais)  
 - 🧩 [Épicos e User Stories](Epicos-e-User-Stories)  
 - ✅ [Critérios de Aceite](Criterios-de-Aceite)  
-- 🧪 [Plano de Testes](Plano-de-Teste)
+- 🎯 [Plano de Testes](Plano-de-Teste)
 - 📋 [Casos de Testes](Casos-de-Testes)  
 - 🪲 [Registro Incidentes](Registros-Incidentes)  
 
