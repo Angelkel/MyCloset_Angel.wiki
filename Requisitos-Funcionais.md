@@ -8,19 +8,19 @@ O sistema foi desenvolvido para atender integralmente os seguintes requisitos:
 
 ---
 
-## 📑 Lista de Requisitos  
+## 📑 Lista de Requisitos Funcionais
 
 **1.	RF01 – Listagem de Mensagens:**<br>
 Exibir lista de mensagens no painel esquerdo com ícone de perfil, nome, data, hora e ícone do canal.<br><br>
 **2.	RF02 – Filtro por Canal:** <br> Permitir filtrar mensagens por WhatsApp, Telegram, E-mail, Instagram e Facebook.<br><br>
-**3.	RF03 – Filtro por Status:**<br> Permitir filtrar mensagens por status (Concluída, Em Andamento, Abandono, Marketing).<br><br>
+**3.	RF03 – Filtro por Status:**<br> Permitir filtrar mensagens por status (Concluída, Em Andamento).<br><br>
 **4.	RF04 – Busca por Texto:**<br> Possibilitar pesquisa por nome ou conteúdo da mensagem.<br><br>
 **5.	RF05 – Seleção de Mensagem:**<br> Ao clicar na mensagem, carregar o chat no painel direito.<br><br>
 **6.	RF06 – Acesso pelo Ícone do Canal:**<br> Ao clicar no ícone do canal, carregar a respectiva mensagem.<br><br>
 **7.	RF07 – Exibição do Nome no Chat:**<br> Mostrar o nome da pessoa no topo do chat.<br><br>
 **8.	RF08 – Botão “Concluir”:**<br> Finalizar atendimento exibindo mensagem de confirmação e atualizando status.<br><br>
-**9.	RF09 – Botão “Em Andamento”:**<br> Retornar mensagem para a fila exibindo mensagem de confirmação.<br><br>
-**10.	RF10 – Exibição dos Botões de Ação**:<br> Garantir que os botões estejam sempre visíveis quando houver uma mensagem selecionada.<br><br>
+**9.	RF09 – Botão “Em Andamento”:**<br> Retornar mensagem para a fila exibindo mensagem de confirmação: "Mensagem retornada para fila de atendimento!"<br><br>
+**10.	RF10 – Exibição dos Botões de Ação**:<br> Garantir que os botões estejam sempre visíveis quando houver uma mensagem selecionada. Botões "Concluir" e "Em Andamento"<br><br>
 **11.	RF11 – Campo de Resposta:**<br> Área de texto para digitação de resposta com limite de 255 caracteres e contador.<br><br>
 **12.	RF12 – Botão de Enviar:**<br> Enviar mensagem ao clicar no ícone de avião de papel ou pressionando Enter.<br><br>
 **13.	RF13 – Botões Integrados:**<br> Exibir botões "Concluir" e "Em Andamento" abaixo do campo de resposta.<br><br>
